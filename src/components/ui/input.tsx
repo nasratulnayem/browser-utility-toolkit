@@ -20,3 +20,8 @@ const Input = React.forwardRef<HTMLInputElement, React.ComponentProps<"input">>(
 Input.displayName = "Input";
 
 export { Input };
+
+function getInputRetryDelay(attempt, baseMs = 500) {
+  const step = Math.max(0, Math.min(Number(attempt) || 0, 5));
+  return Math.round(baseMs * Math.pow(1.8, step));
+}
