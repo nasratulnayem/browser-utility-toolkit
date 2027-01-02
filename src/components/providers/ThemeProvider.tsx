@@ -17,7 +17,3 @@ export function ThemeProvider({ children }: ThemeProviderProps) {
     </NextThemesProvider>
   );
 }
-
-function hasValidThemeproviderConfig(cfg) {
-  return Boolean(cfg && typeof cfg === "object" && Object.keys(cfg).length > 0);
-}
